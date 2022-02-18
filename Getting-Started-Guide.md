@@ -109,36 +109,68 @@ _snap connect storage-explorer:password-manager-service_
 
 You can start Azure Storage Explorer now, accept the EUA and continue.
 
+![Screenshot (50)](https://user-images.githubusercontent.com/98894994/154739888-14c4d4be-0af1-4f78-bb62-d2e1711b8d76.png)
+
 The Connect to Azure Storage dialog opens. In the Select Resource panel, select Subscription. 
+
+![Screenshot (51)](https://user-images.githubusercontent.com/98894994/154739906-5a4c9153-872a-48b8-a0cd-ad9f6fd64855.png)
+
 In the Select Azure Environment panel, select an Azure environment to sign in to. Then select Next.
 
+![Screenshot (52)](https://user-images.githubusercontent.com/98894994/154739955-d10b3e14-de82-48a9-a4ae-a3f55feb0c41.png)
+
 Sign in and continue.
+
+![Screenshot (53)](https://user-images.githubusercontent.com/98894994/154740038-62c0194a-0be8-488f-853f-2f806871e265.png)
+
+![Screenshot (54)](https://user-images.githubusercontent.com/98894994/154740047-f1df412a-20df-4559-b715-bc5c29f4758e.png)
+
 After you successfully sign in with an Azure account, the account and the Azure subscriptions associated with that account appear under ACCOUNT MANAGEMENT. Select the Azure subscriptions that you want to work with, and then select Apply.
 
+![Screenshot (55)](https://user-images.githubusercontent.com/98894994/154740096-1c15e568-67ee-49b0-b7d0-1d2ad48e38f4.png)
+
 EXPLORER displays the storage accounts associated with the selected Azure subscriptions
+
+![Screenshot (56)](https://user-images.githubusercontent.com/98894994/154740114-7da044f0-ff38-4564-adb8-c6db834291e9.png)
 
 # Storage Explorer: Basic Navigation
 ## How to navigate to shared storage
 Open the storage explorer.
 Make sure that the EXPLORER icon is highlighted on the left-hand side.
 
+![Screenshot (57)](https://user-images.githubusercontent.com/98894994/154740166-b8c73c11-8845-45df-978f-11bac9118be6.png)
+
 Click the NRC-KITS-CLOUD-SERVICES drop-down tab. (HINT: The second key icon)
+
+![Screenshot (58)](https://user-images.githubusercontent.com/98894994/154740182-b5d2ae4d-d67e-4529-abe0-b7e970781d58.png)
 
 Click the Storage Accounts drop-down tab.
 
+![Screenshot (59)](https://user-images.githubusercontent.com/98894994/154740192-badd1bb8-4023-4af5-a7a6-a2567796e58e.png)
+
 Click the dtpilotteam drop-down tab.
 
+![Screenshot (60)](https://user-images.githubusercontent.com/98894994/154740197-d046d20b-ee61-4dc8-aa41-c30e6e9e0198.png)
+
 Click the Blob Containers drop-down tab.
+
+![Screenshot (61)](https://user-images.githubusercontent.com/98894994/154740201-83fec6ca-160e-4632-afe3-2f471626926b.png)
 
 From there, select the blob container that you will be using to share your data. (This might have been created for you so consult a supervisor or project manager)
 ## How to create a blob container
 After you have navigated to the blob containers drop-down tab, right-click it.
 
+![Screenshot (62)](https://user-images.githubusercontent.com/98894994/154740223-dd34db75-2ef3-4354-b7e9-6f5ea00078b8.png)
+
 You will then be prompted to give the container a name. NOTE: you must use only lowercase letters and numbers, no spaces are allowed.
+
+![Screenshot (63)](https://user-images.githubusercontent.com/98894994/154740246-acc127c6-8c4e-4ba2-9204-c52e2e9b4ba7.png)
 
 ## How to upload/download blobs
 Start by selecting the blob container you want to upload/download on.
 You can upload or download by using the buttons on the toolbar above.
+
+![Screenshot (64)](https://user-images.githubusercontent.com/98894994/154740259-575a4037-80da-40dc-a645-dabfe519ef6c.png)
 
 # What is Blob Storage?
 Azure Blob (Binary Large Object) Storage is Microsoft's cloud object storage solution. A blob is an unstructured data object, for example: images, text files, audio files, file backups, logs, etc. Azure Blob Storage is optimized for storing very large volumes of data that aren’t constrained to a specific model or schema (unstructured). Blob Storage is highly convenient and customizable to your needs. Users have many options to store and retrieve data from an instance of Azure Blob Storage.
