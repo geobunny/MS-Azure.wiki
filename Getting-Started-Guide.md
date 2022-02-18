@@ -67,156 +67,52 @@ You can start Azure Storage Explorer now, accept the EUA and continue.
 The Connect to Azure Storage dialog opens. In the Select Resource panel, select Subscription. 
 In the Select Azure Environment panel, select an Azure environment to sign in to. Then select Next.
 
+Sign in and continue.
+After you successfully sign in with an Azure account, the account and the Azure subscriptions associated with that account appear under ACCOUNT MANAGEMENT. Select the Azure subscriptions that you want to work with, and then select Apply.
 
+EXPLORER displays the storage accounts associated with the selected Azure subscriptions
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-13. Sign in and continue.
-14. After you successfully sign in with an Azure account, the account and the Azure subscriptions associated with that account appear under ACCOUNT MANAGEMENT. Select the Azure subscriptions that you want to work with, and then select Apply.
-
-
-
-
-
-
-
-
-15. EXPLORER displays the storage accounts associated with the selected Azure subscriptions
-
-
-
-
-
-
-
-Storage Explorer: Basic Navigation
-How to navigate to shared storage
+# Storage Explorer: Basic Navigation
+## How to navigate to shared storage
 Open the storage explorer.
 Make sure that the EXPLORER icon is highlighted on the left-hand side.
 
-
-
-
-
-
-
 Click the NRC-KITS-CLOUD-SERVICES drop-down tab. (HINT: The second key icon)
-
-
-
-
-
-
-
-
 
 Click the Storage Accounts drop-down tab.
 
-
-
-
-
-
-
-
-
 Click the dtpilotteam drop-down tab.
-
-
-
-
-
-
-
-
-
 
 Click the Blob Containers drop-down tab.
 
-
-
-
-
-
-
-
-
-
-
 From there, select the blob container that you will be using to share your data. (This might have been created for you so consult a supervisor or project manager)
-How to create a blob container
+## How to create a blob container
 After you have navigated to the blob containers drop-down tab, right-click it.
-
-
-
-
-
-
-
 
 You will then be prompted to give the container a name. NOTE: you must use only lowercase letters and numbers, no spaces are allowed.
 
-
-
-
-
-
-
-
-
-How to upload/download blobs
+## How to upload/download blobs
 Start by selecting the blob container you want to upload/download on.
 You can upload or download by using the buttons on the toolbar above.
 
-
-
-
-
-
-
-What is Blob Storage?
+# What is Blob Storage?
 Azure Blob (Binary Large Object) Storage is Microsoft's cloud object storage solution. A blob is an unstructured data object, for example: images, text files, audio files, file backups, logs, etc. Azure Blob Storage is optimized for storing very large volumes of data that aren’t constrained to a specific model or schema (unstructured). Blob Storage is highly convenient and customizable to your needs. Users have many options to store and retrieve data from an instance of Azure Blob Storage.
+
 Microsoft maintains client libraries for .Net, Java, Node.js, Python, Go, PHP, and Ruby. Additionally, you can also access objects using HTTP/HTTPS. Another selling point is that you also have security built-in through Microsoft's platform, as well as the additional benefit of high availability and disaster recovery.
 Find out more here.
 
-Structure of Blob Storage
+# Structure of Blob Storage
 Blob Storage is relatively intuitive and similar to a traditional file structure: directory>subdirectory>file schema. Each Azure Blob Storage account (the key icons) can contain an unlimited number of containers (subdirectories), and each container can contain an unlimited number of blobs (files). People often think of the container as the directory in the above example, and try to create folders within the containers to replicate a traditional structure, producing a virtual file structure. However, it is better to think of the container as the subdirectory from above and the account itself as the top directory. 
-Find out more here.
-Types of Blobs
-Block Blobs
+Find out more [here](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction#blob-storage-resources).
+# Types of Blobs
+## Block Blobs
 Optimized for large 'blocks' of data and identified by a single block ID, a block blob can hold 50,000 blocks.
-Page Blobs
+## Page Blobs
 Collections of 512-byte pages optimized for read/write operations.
-Append Blobs
+## Append Blobs
 Composed of block blobs optimized for append operations, new blocks are added to the end of the blob. Updating/deleting are not supported.
 Find out more here.
-IT Contacts
+# IT Contacts
 For further Azure questions email  olivia.gerryrice@ec.gc.ca or message her on teams.
 For further Guidline and Policy questions email  carlo.cormier@ec.gc.ca or message him on teams.
 Firewall Manager (SSC) - Dany Bordeleau
