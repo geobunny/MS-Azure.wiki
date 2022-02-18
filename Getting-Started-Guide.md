@@ -114,6 +114,9 @@ Composed of block blobs optimized for append operations, new blocks are added to
 Find out more [here](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction#blobs).
 # IT Contacts
 For further Azure questions email [olivia.gerryrice@ec.gc.ca](olivia.gerryrice@ec.gc.ca) or message her on teams.
+
 For further Guidline and Policy questions email [carlo.cormier@ec.gc.ca](carlo.cormier@ec.gc.ca) or message him on teams.
+
 Firewall Manager (SSC) - Dany Bordeleau
+
 WAN Manager (SSC) - Susan Paterson
