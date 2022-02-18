@@ -15,200 +15,57 @@ Once you have accepted the invitation, you will be taken to your default browser
 One you set up your MFA you will be asked to authenticate via the method you have just set up. You will then be asked to sign-in to your ECCC Microsoft account (what you would have entered on the guest form). 
 The next step will be to download Storage Explorer onto your desktop.
 # Storage Explorer desktop application
-## Windows Edition 
-(Created by Zeyad Abu-Snineh)
+## Windows Edition - Created by Zeyad Abu-Snineh
 Navigate with your browser to https://azure.microsoft.com/en-us/features/storage-explorer/
 
 This will download:
 
 Run the file.
 
-
-
-
-
-
-
 Accept the terms and click Install.
 
-
-
-
-
-
-
-
 Click next.
 
-
-
-
-
-
-
 Click next.
-
-
-
 
 Click next to launch the explorer.
 
-
-
-
-
-
-
-
-
 Select subscription.
 
-
-
-
-
-
-
-
-
-
-
 This will open below. Select Azure and then click next.
-
-
-
-
-
-
-
-
 
 Use your MS Teams username and password and log in.
 Open explorer
 
-
-
-
-
-
-
-
-
-
-
 Expand storage accounts list, Now you can use the existing folders or create your own folder.
 
-
-
-
-
-
-
-
-
-Linux Edition 
-(Created by Zeyad Abu-Snineh)
+## Linux Edition - Created by Zeyad Abu-Snineh
 Start by visiting Microsoft Azure Storage Explorer page, once you select Linux you will be redirected to Snap Store, Storage Explorer is available in the Snap Store for most common distributions of Linux. We recommend Snap Store for this installation. The Storage Explorer snap installs all of its dependencies and updates when new versions are published to the Snap Store.
 Navigate with your browser to https://azure.microsoft.com/en-us/features/storage-explorer/
 
-
-
-
-
 Once you click download now you will be redirected to Snap Store. 
-
-
-
-
-
-
-
-
-
 
 Scroll down in the Snap Store page and choose your Linux distribution to get detailed installation instructions.
 
-
-
-
-
-
-
 Once selected your distribution you will get a page with detailed instructions and command to install Azure Storage Explorer.
-
-
-
-
-
-
-
-
-
-
 
 Open a Terminal.
 
 
-
-
-
-
-
 Type the recommended command: 
-sudo snap install storage-explorer 
-
-
-
-
-
-
-
-
-
-
-
-
-
+_sudo snap install storage-explorer_
 
 Once it’s installed you will get the following screen.
 
-
-
-
-
 Azure Storage Explorer will show in your apps. 
-
-
-
-
-
 
 Next step Microsoft Azure Storage must be connected to the system’s password manager, please use the following command: 
 snap connect storage-explorer:password-manager-service
 
+You can start Azure Storage Explorer now, accept the EUA and continue.
 
-
-
-10. You can start Azure Storage Explorer now, accept the EUA and continue.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-11. The Connect to Azure Storage dialog opens. In the Select Resource panel, select Subscription. 
-12. In the Select Azure Environment panel, select an Azure environment to sign in to. Then select Next.
+The Connect to Azure Storage dialog opens. In the Select Resource panel, select Subscription. 
+In the Select Azure Environment panel, select an Azure environment to sign in to. Then select Next.
 
 
 
