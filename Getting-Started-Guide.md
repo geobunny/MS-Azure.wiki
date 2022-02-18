@@ -58,6 +58,7 @@ Use your MS Teams username and password and log in.
 Open explorer
 
 ![Screenshot (38)](https://user-images.githubusercontent.com/98894994/154737788-7354056a-4256-48f1-8195-948adefb1a8a.png)
+
 Expand storage accounts list, Now you can use the existing folders or create your own folder.
 
 ![Screenshot (39)](https://user-images.githubusercontent.com/98894994/154737814-2b20f9c0-3787-4479-87b7-0a99ba07cf6e.png)
@@ -66,24 +67,45 @@ Expand storage accounts list, Now you can use the existing folders or create you
 Start by visiting Microsoft Azure Storage Explorer page, once you select Linux you will be redirected to Snap Store, Storage Explorer is available in the Snap Store for most common distributions of Linux. We recommend Snap Store for this installation. The Storage Explorer snap installs all of its dependencies and updates when new versions are published to the Snap Store.
 Navigate with your browser to https://azure.microsoft.com/en-us/features/storage-explorer/
 
+![Screenshot (40)](https://user-images.githubusercontent.com/98894994/154737957-a40fd6d9-ffba-4980-9627-a738834511b5.png)
+
 Once you click download now you will be redirected to Snap Store. 
+
+![Screenshot (41)](https://user-images.githubusercontent.com/98894994/154737967-6624ac9b-5997-44da-8f51-631dae5b6440.png)
 
 Scroll down in the Snap Store page and choose your Linux distribution to get detailed installation instructions.
 
+![Screenshot (42)](https://user-images.githubusercontent.com/98894994/154737981-c085f34c-6c4f-4253-a81d-e9cb5e6606a7.png)
+
 Once selected your distribution you will get a page with detailed instructions and command to install Azure Storage Explorer.
+
+![Screenshot (43)](https://user-images.githubusercontent.com/98894994/154737999-5a8d323b-616f-495d-8de7-d02e08e9207a.png)
 
 Open a Terminal.
 
+![Screenshot (44)](https://user-images.githubusercontent.com/98894994/154738014-a687ce7c-1870-46c1-9134-fa1a88bd5cd9.png)
 
 Type the recommended command: 
+
 _sudo snap install storage-explorer_
+
+![Screenshot (45)](https://user-images.githubusercontent.com/98894994/154738059-d2ef8373-bcf2-4ffc-ae89-bf5ebccf0f4b.png)
 
 Once it’s installed you will get the following screen.
 
+![Screenshot (46)](https://user-images.githubusercontent.com/98894994/154738082-4655f048-e015-47e6-a105-aadd73f0c394.png)
+
+![Screenshot (47)](https://user-images.githubusercontent.com/98894994/154738090-a63b28ca-870c-4ba3-9ffc-e28658018815.png)
+
 Azure Storage Explorer will show in your apps. 
 
+![Screenshot (48)](https://user-images.githubusercontent.com/98894994/154738108-323b6420-4bc6-480c-8b7c-36f408d57eca.png)
+
 Next step Microsoft Azure Storage must be connected to the system’s password manager, please use the following command: 
-snap connect storage-explorer:password-manager-service
+
+_snap connect storage-explorer:password-manager-service_
+
+![Screenshot (49)](https://user-images.githubusercontent.com/98894994/154738240-8cb4dbc0-1662-497b-be47-99790924f025.png)
 
 You can start Azure Storage Explorer now, accept the EUA and continue.
 
