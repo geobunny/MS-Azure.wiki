@@ -111,9 +111,9 @@ Optimized for large 'blocks' of data and identified by a single block ID, a bloc
 Collections of 512-byte pages optimized for read/write operations.
 ## Append Blobs
 Composed of block blobs optimized for append operations, new blocks are added to the end of the blob. Updating/deleting are not supported.
-Find out more here.
+Find out more [here](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction#blobs).
 # IT Contacts
-For further Azure questions email  olivia.gerryrice@ec.gc.ca or message her on teams.
-For further Guidline and Policy questions email  carlo.cormier@ec.gc.ca or message him on teams.
+For further Azure questions email [olivia.gerryrice@ec.gc.ca](olivia.gerryrice@ec.gc.ca) or message her on teams.
+For further Guidline and Policy questions email [carlo.cormier@ec.gc.ca](carlo.cormier@ec.gc.ca) or message him on teams.
 Firewall Manager (SSC) - Dany Bordeleau
 WAN Manager (SSC) - Susan Paterson
