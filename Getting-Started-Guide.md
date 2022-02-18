@@ -20,26 +20,47 @@ The next step will be to download Storage Explorer onto your desktop.
 ## Windows Edition - Created by Zeyad Abu-Snineh
 Navigate with your browser to https://azure.microsoft.com/en-us/features/storage-explorer/
 
-This will download:
+![pic-2](https://user-images.githubusercontent.com/98894994/154735974-efa5c49a-fdda-494b-bad0-70183f122a2f.png)
 
+This will download:
 Run the file.
+
+![pic-3](https://user-images.githubusercontent.com/98894994/154735844-8496c843-93bd-4c78-bca8-4c313362f156.png)
 
 Accept the terms and click Install.
 
-Click next.
+![pic-4](https://user-images.githubusercontent.com/98894994/154735856-a18917c6-079b-4a2a-82f1-42941d06f973.png)
 
 Click next.
+
+![Screenshot (32)](https://user-images.githubusercontent.com/98894994/154737543-dde800d4-9296-4404-b189-9f3bf345e200.png)
+
+Click next.
+
+![Screenshot (33)](https://user-images.githubusercontent.com/98894994/154737553-e3feb233-6d69-44a4-9107-d3a6caf13ddd.png)
 
 Click next to launch the explorer.
 
+![Screenshot (34)](https://user-images.githubusercontent.com/98894994/154737568-92bd7404-d2e9-4a79-8156-c078c7fff911.png)
+
 Select subscription.
+
+![Screenshot (35)](https://user-images.githubusercontent.com/98894994/154737580-c3e2a10b-49e1-426b-aea4-3004dcd67da4.png)
 
 This will open below. Select Azure and then click next.
 
+![Screenshot (36)](https://user-images.githubusercontent.com/98894994/154737594-63d6c422-d5bd-422f-a874-386bc8aa14b0.png)
+
 Use your MS Teams username and password and log in.
+
+![Screenshot (37)](https://user-images.githubusercontent.com/98894994/154737628-78963015-e9e0-4737-b575-e8e7da2daeba.png)
+
 Open explorer
 
+![Screenshot (38)](https://user-images.githubusercontent.com/98894994/154737788-7354056a-4256-48f1-8195-948adefb1a8a.png)
 Expand storage accounts list, Now you can use the existing folders or create your own folder.
+
+![Screenshot (39)](https://user-images.githubusercontent.com/98894994/154737814-2b20f9c0-3787-4479-87b7-0a99ba07cf6e.png)
 
 ## Linux Edition - Created by Zeyad Abu-Snineh
 Start by visiting Microsoft Azure Storage Explorer page, once you select Linux you will be redirected to Snap Store, Storage Explorer is available in the Snap Store for most common distributions of Linux. We recommend Snap Store for this installation. The Storage Explorer snap installs all of its dependencies and updates when new versions are published to the Snap Store.
