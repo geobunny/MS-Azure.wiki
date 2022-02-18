@@ -1,13 +1,15 @@
 # Finding your IP range
 For external partners, please contact your department’s firewall manager.
-ECCC’s departmental IP Range is 205.211.133.128/29. For any issues with firewalls in ECCC contact Dany Bordeleau.
+ECCC’s departmental IP Range is ------. For any issues with firewalls in ECCC contact Dany Bordeleau.
 
 # NRC New Azure B2B Guest Account Request
 Submit the form to your sponsor to sign and have them submit the form to the NRC-KITS team for authorization.
 
 # Accepting Azure Invite and Multi-factor Authentication (MFA)
 After the guest form has been processed, you will be sent an invitation from this account:
-![](https://drive.google.com/file/d/1y7SXJ8uKbal9CY9lrlc8FqkFG_1SZPYU/view?usp=sharing)
+
+![pic-1](https://user-images.githubusercontent.com/98894994/154735004-7cb79a69-d7b3-4192-b267-11d2ff14cb06.png)
+
 Once you have accepted the invitation, you will be taken to your default browser and be prompted to set up Multi-factor Authentication (MFA). This can be done a few ways:
 1. Microsoft Authenticator App
 2. Mobile Phone (Text)
@@ -102,7 +104,7 @@ Microsoft maintains client libraries for .Net, Java, Node.js, Python, Go, PHP, a
 Find out more here.
 
 # Structure of Blob Storage
-Blob Storage is relatively intuitive and similar to a traditional file structure: directory>subdirectory>file schema. Each Azure Blob Storage account (the key icons) can contain an unlimited number of containers (subdirectories), and each container can contain an unlimited number of blobs (files). People often think of the container as the directory in the above example, and try to create folders within the containers to replicate a traditional structure, producing a virtual file structure. However, it is better to think of the container as the subdirectory from above and the account itself as the top directory. 
+Blob Storage is relatively intuitive and similar to a traditional file structure: **directory>subdirectory>file** schema. Each Azure Blob Storage account (the key icons) can contain an unlimited number of containers (subdirectories), and each container can contain an unlimited number of blobs (files). People often think of the container as the directory in the above example, and try to create folders within the containers to replicate a traditional structure, producing a virtual file structure. However, it is better to think of the container as the subdirectory from above and the account itself as the top directory. 
 Find out more [here](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction#blob-storage-resources).
 # Types of Blobs
 ## Block Blobs
