@@ -52,7 +52,7 @@ This will open below. Select Azure and then click next.
 
 ![Screenshot (36)](https://user-images.githubusercontent.com/98894994/154737594-63d6c422-d5bd-422f-a874-386bc8aa14b0.png)
 
-Use your MS Teams username and password and log in.
+Use your MS Teams username, password, and log-in.
 
 ![Screenshot (37)](https://user-images.githubusercontent.com/98894994/154737628-78963015-e9e0-4737-b575-e8e7da2daeba.png)
 
@@ -60,12 +60,12 @@ Open explorer
 
 ![Screenshot (38)](https://user-images.githubusercontent.com/98894994/154737788-7354056a-4256-48f1-8195-948adefb1a8a.png)
 
-Expand storage accounts list, Now you can use the existing folders or create your own folder.
+Expand the storage accounts list, now you can use the existing folders or create your own folder.
 
 ![Screenshot (39)](https://user-images.githubusercontent.com/98894994/154737814-2b20f9c0-3787-4479-87b7-0a99ba07cf6e.png)
 
 ## Linux Edition - Created by Zeyad Abu-Snineh
-Start by visiting Microsoft Azure Storage Explorer page, once you select Linux you will be redirected to Snap Store, Storage Explorer is available in the Snap Store for most common distributions of Linux. We recommend Snap Store for this installation. The Storage Explorer snap installs all of its dependencies and updates when new versions are published to the Snap Store.
+Start by visiting Microsoft Azure Storage Explorer page, once you select Linux you will be redirected to Snap Store. Storage Explorer is available in the Snap Store for most common distributions of Linux. We recommend Snap Store for this installation. The Storage Explorer snap installs all of its dependencies and updates when new versions are published to the Snap Store.
 Navigate with your browser to https://azure.microsoft.com/en-us/features/storage-explorer/
 
 ![Screenshot (40)](https://user-images.githubusercontent.com/98894994/154737957-a40fd6d9-ffba-4980-9627-a738834511b5.png)
