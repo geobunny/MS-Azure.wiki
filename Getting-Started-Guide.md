@@ -19,7 +19,7 @@ One you set up your MFA you will be asked to authenticate via the method you hav
 The next step will be to download Storage Explorer onto your desktop.
 # Storage Explorer desktop application
 ## Windows Edition - Created by Zeyad Abu-Snineh
-Navigate with your browser to https://azure.microsoft.com/en-us/features/storage-explorer/
+Navigate with your browser to https://azure.microsoft.com/en-us/features/storage-explorer/ (Make sure the operating system drop-down menu is set to your Windows operating system)
 
 ![pic-2](https://user-images.githubusercontent.com/98894994/154735974-efa5c49a-fdda-494b-bad0-70183f122a2f.png)
 
