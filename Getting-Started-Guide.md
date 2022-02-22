@@ -1,10 +1,10 @@
 # Finding your IP range
-For external partners, please contact your department’s firewall manager for the best result. You are looking for the Public IP Address you use to get on the internet. If you are under one of the departments under the science portfolio, you can start a ticket with the ECD Group ITS00341 which covers HC, NRC, NRCan, CNSC, CSA, DFO, CFIA, and AAFC - the manager is Stephen Mellish
+For external partners, please contact your department’s firewall manager for the best result. You are looking for the **Public IP Address** you use to get on the internet. If you are member of one of the departments under the science portfolio, you can start a ticket with the **ECD Group ITS00341** which covers HC, NRC, NRCan, CNSC, CSA, DFO, CFIA, and AAFC - the manager is Stephen Mellish (Stephen.Mellish@ssc-spc.gc.ca).
 
-For any issues with firewalls in ECCC contact Dany Bordeleau.
+For any issues with firewalls in ECCC, contact Dany Bordeleau (dany.bordeleau@ssc-spc.gc.ca).
 
 # NRC New Azure B2B Guest Account Request
-Submit the NRC New Azure B2B Guest Account Request form to your sponsor to sign and have them submit the form to the NRC-KITS team for authorization.
+Submit the **NRC New Azure B2B Guest Account Request form** to your sponsor to sign, and have them submit the form to the NRC-KITS team for authorization.
 
 # Accepting Azure Invite and Multi-factor Authentication (MFA)
 After the guest form has been processed, you will be sent an invitation from this account:
@@ -191,10 +191,10 @@ Collections of 512-byte pages optimized for read/write operations.
 Composed of block blobs optimized for append operations, new blocks are added to the end of the blob. Updating/deleting are not supported.
 Find out more [here](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction#blobs).
 # IT Contacts
-For further Azure questions email [olivia.gerryrice@ec.gc.ca](olivia.gerryrice@ec.gc.ca) or message her on teams.
+For further Azure questions, email [olivia.gerryrice@ec.gc.ca](olivia.gerryrice@ec.gc.ca) or message her on Microsoft Teams.
 
-For further Guidline and Policy questions email [carlo.cormier@ec.gc.ca](carlo.cormier@ec.gc.ca) or message him on teams.
+For further Guideline and Policy questions, email [carlo.cormier@ec.gc.ca](carlo.cormier@ec.gc.ca) or message him on Microsoft Teams.
 
-Firewall Manager (SSC) - Dany Bordeleau
+Firewall Manager (SSC) - Dany Bordeleau [dany.bordeleau@ssc-spc.gc.ca](dany.bordeleau@ssc-spc.gc.ca)
 
-WAN Manager (SSC) - Susan Paterson
+WAN Manager (SSC) - Susan Paterson [Susan.Paterson@ssc-spc.gc.ca](Susan.Paterson@ssc-spc.gc.ca)
