@@ -1,6 +1,7 @@
 # Finding your IP range
-For external partners, please contact your department’s firewall manager.
-ECCC’s departmental IP Range is ------. For any issues with firewalls in ECCC contact Dany Bordeleau.
+For external partners, please contact your department’s firewall manager for the best result. You are looking for the Public IP Address you use to get on the internet. If you are under one of the departments under the science portfolio, you can start a ticket with the ECD Group ITS00341 which covers HC, NRC, NRCan, CNSC, CSA, DFO, CFIA, and AAFC - the manager is Stephen Mellish
+
+For any issues with firewalls in ECCC contact Dany Bordeleau.
 
 # NRC New Azure B2B Guest Account Request
 Submit the form to your sponsor to sign and have them submit the form to the NRC-KITS team for authorization.
