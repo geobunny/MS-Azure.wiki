@@ -4,7 +4,7 @@ For external partners, please contact your department’s firewall manager for t
 For any issues with firewalls in ECCC contact Dany Bordeleau.
 
 # NRC New Azure B2B Guest Account Request
-Submit the form to your sponsor to sign and have them submit the form to the NRC-KITS team for authorization.
+Submit the NRC New Azure B2B Guest Account Request form to your sponsor to sign and have them submit the form to the NRC-KITS team for authorization.
 
 # Accepting Azure Invite and Multi-factor Authentication (MFA)
 After the guest form has been processed, you will be sent an invitation from this account:
