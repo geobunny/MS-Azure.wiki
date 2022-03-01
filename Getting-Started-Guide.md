@@ -8,7 +8,7 @@ For any issues with firewalls in ECCC, contact Dany Bordeleau (dany.bordeleau@ss
 
 To begin, start by downloading Microsoft Storage Explorer -- if you're unsure of how to do this you can follow the tutorial and links lower on this page.
 
-Open Storage Explorer and Click on this icon on the left-hand side <img width="38" alt="fileshareconnect" src="https://user-images.githubusercontent.com/98894994/156172083-f445f038-856b-4577-b79a-dd776e1cfd27.png">
+Open Storage Explorer (No VPN Connection Needed) and Click on this icon on the left-hand side <img width="38" alt="fileshareconnect" src="https://user-images.githubusercontent.com/98894994/156172083-f445f038-856b-4577-b79a-dd776e1cfd27.png">
 
 This should open a dialog box with a few connection options, Click **Blob Container**.
 
