@@ -1,7 +1,26 @@
-# Finding your IP range
+# Getting Connected to Azure
+##  Finding your IP range
 For external partners, please contact your department’s firewall manager for the best result. You are looking for the **Public IP Address** you use to get on the internet. If you are member of one of the departments under the science portfolio, you can start a ticket with the **ECD Group ITS00341** which covers HC, NRC, NRCan, CNSC, CSA, DFO, CFIA, and AAFC - the manager is Stephen Mellish (Stephen.Mellish@ssc-spc.gc.ca).
 
 For any issues with firewalls in ECCC, contact Dany Bordeleau (dany.bordeleau@ssc-spc.gc.ca).
+
+## Connecting with SAS URL for External Partners
+
+To begin, start by downloading Microsoft Storage Explorer -- if you're unsure of how to do this you can follow the tutorial and links lower on this page.
+
+Open Storage Explorer and Click on this icon on the left-hand side <img width="38" alt="fileshareconnect" src="https://user-images.githubusercontent.com/98894994/156172083-f445f038-856b-4577-b79a-dd776e1cfd27.png">
+
+This should open a dialog box with a few connection options, Click "Blob Container"
+![Screenshot (69)](https://user-images.githubusercontent.com/98894994/156172830-854f6740-07aa-42b7-926e-af1a33aba7e3.png)
+
+Select "Shared Access Signature URL (SAS)" and Click Next
+![Screenshot (70)](https://user-images.githubusercontent.com/98894994/156172902-dbbcd1b4-8e7a-410f-b99a-a0ef2eba6bb0.png)
+
+Click Next
+
+Paste the SAS URL provided into the "Blob Container URL:" field and Click Next. (The display name should appear automatically once the URL has been pasted)
+![Screenshot (71)](https://user-images.githubusercontent.com/98894994/156173049-a255af9e-fb44-4990-a55f-2f8160e65a6d.png)
+
 
 # NRC New Azure B2B Guest Account Request
 Submit the **NRC New Azure B2B Guest Account Request form** to your sponsor to sign, and have them submit the form to the NRC-KITS team for authorization.
